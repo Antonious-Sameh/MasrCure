@@ -1,0 +1,6 @@
+# السماح لكل محركات البحث بفهرسة الموقع بالكامل
+User-agent: *
+Disallow:
+
+# رابط ملف sitemap
+Sitemap: https://www.masrcure.com/sitemap.xml
